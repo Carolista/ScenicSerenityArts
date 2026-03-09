@@ -336,6 +336,8 @@ p {
 
 .card-content {
 	padding: var(--card-text-padding);
+	display: flex;
+	flex-direction: column;
 }
 
 .card-title {
@@ -356,7 +358,6 @@ p {
 }
 
 .card-button {
-	display: inline-block;
 	font-family: var(--font-family-primary);
 	font-size: var(--card-subtitle-size);
 	color: var(--color-off-white);
@@ -364,8 +365,7 @@ p {
 	padding: var(--spacing-xs) var(--spacing-sm);
 	border-radius: var(--border-radius);
 	margin-top: var(--spacing-xs);
-	float: right;
-	clear: both;
+	align-self: flex-end;
 	user-select: none;
 	transition: color 0.3s ease;
 }
