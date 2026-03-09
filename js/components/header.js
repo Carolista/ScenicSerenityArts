@@ -19,7 +19,7 @@ function createMobileNav() {
 	// Close button
 	const closeBtn = document.createElement('button');
 	closeBtn.className = 'mobile-nav-close';
-	closeBtn.innerHTML = '<i class="fa fa-times"></i>';
+	closeBtn.innerHTML = '<i class="fa-duotone fa-regular fa-xmark"></i>';
 	closeBtn.setAttribute('aria-label', 'Close menu');
 
 	// Navigation items
@@ -98,7 +98,7 @@ export function createHeader() {
 	// Create hamburger menu button
 	const hamburger = document.createElement('button');
 	hamburger.className = 'hamburger-menu';
-	hamburger.innerHTML = '<i class="fa fa-bars"></i>';
+	hamburger.innerHTML = '<i class="fa-duotone fa-solid fa-bars"></i>';
 	hamburger.setAttribute('aria-label', 'Open menu');
 
 	header.appendChild(logoLink);
