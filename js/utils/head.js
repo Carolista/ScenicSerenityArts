@@ -166,16 +166,9 @@ export function setUpHead(options = {}) {
 	googleFonts.rel = 'stylesheet';
 	head.appendChild(googleFonts);
 
-	// Add FontAwesome CSS
-	const fontAwesomeCSS = document.createElement('link');
-	fontAwesomeCSS.rel = 'stylesheet';
-	fontAwesomeCSS.href =
-		'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css';
-	head.appendChild(fontAwesomeCSS);
-
 	// Add FontAwesome Kit
 	const fontAwesomeKit = document.createElement('script');
-	fontAwesomeKit.src = 'https://kit.fontawesome.com/679a59d672.js';
+	fontAwesomeKit.src = 'https://kit.fontawesome.com/68e5f20c15.js';
 	fontAwesomeKit.crossOrigin = 'anonymous';
 	head.appendChild(fontAwesomeKit);
 
